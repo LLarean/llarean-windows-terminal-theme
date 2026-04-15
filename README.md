@@ -4,12 +4,7 @@ Custom color scheme for [Windows Terminal](https://github.com/microsoft/terminal
 
 ## Preview
 
-| Property | Value |
-|----------|-------|
-| Background | `#20202A` |
-| Foreground | `#C8C8D8` |
-| Accent | Purple `#C080F0` |
-| Font | Cascadia Mono NF |
+![llarean Dark](screenshots/llarean-dark.png)
 
 ## Installation
 
